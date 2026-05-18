@@ -2,16 +2,22 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import ParticleCanvas from '../components/ParticleCanvas.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Projects from '../components/Projects.astro';
+import Skills from '../components/Skills.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
 ---
 <Layout title="Andrew Tran">
   <Header />
   <ParticleCanvas />
   <main class="relative z-10">
-    <section class="h-screen flex items-center justify-center">
-      <h1 class="font-display text-4xl">Header Test</h1>
-    </section>
-    <section id="about" class="h-screen flex items-center justify-center">
-      <h2 class="font-display text-4xl">About</h2>
-    </section>
+    <Hero />
+    <About />
+    <Projects />
+    <Skills />
+    <Contact />
   </main>
+  <Footer />
 </Layout>
