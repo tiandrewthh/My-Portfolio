@@ -1,0 +1,95 @@
+---
+import ScrollReveal from './ScrollReveal.astro';
+
+interface Project {
+  name: string;
+  description: string;
+  tech: string[];
+  github?: string;
+  demo?: string;
+}
+
+const projects: Project[] = [
+  {
+    name: 'DJ Playlist Optimiser',
+    description: 'Reorders djay Pro playlists for smoother DJ sets using Camelot key compatibility, BPM progression, and energy flow. Uses simulated annealing and machine learning to learn from your mixing style.',
+    tech: ['Python', 'FastAPI', 'librosa', 'scikit-learn'],
+    github: 'https://github.com/tiandrewthh/djay-Pro-Playlist-Optimiser',
+  },
+  {
+    name: 'ML Image Classifier',
+    description: 'Convolutional neural network for multi-class image classification with data augmentation, transfer learning, and hyperparameter optimization. Achieved 94% accuracy on CIFAR-10.',
+    tech: ['Python', 'PyTorch', 'OpenCV', 'NumPy'],
+    github: '#',
+  },
+  {
+    name: 'Personal Portfolio',
+    description: 'This site — built with Astro, Tailwind CSS, and Canvas animations. Focuses on performance, accessibility, and a distinctive dark aesthetic inspired by terminal interfaces.',
+    tech: ['Astro', 'Tailwind CSS', 'TypeScript', 'Canvas API'],
+    github: '#',
+  },
+];
+---
+
+<section id="projects" class="px-6 py-24 lg:px-8 lg:py-32">
+  <ScrollReveal>
+    <div class="mx-auto max-w-[1280px]">
+      <p class="mb-4 font-mono text-xs tracking-[0.2em] uppercase text-text-muted">Projects</p>
+
+      <h2 class="mb-12 font-display text-3xl font-bold leading-tight tracking-tight text-text-primary lg:text-4xl">
+        Selected Work
+      </h2>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {projects.map((project) => (
+          <article class="group border border-bg-tertiary bg-bg-secondary p-6 transition-all duration-300 hover:border-accent-warm/50 hover:-translate-y-0.5">
+            <h3 class="mb-3 font-display text-xl font-bold text-text-primary">
+              {project.name}
+            </h3>
+
+            <p class="mb-4 text-sm leading-relaxed text-text-secondary">
+              {project.description}
+            </p>
+
+            <div class="mb-6 flex flex-wrap gap-2">
+              {project.tech.map((t) => (
+                <span class="font-mono text-[0.65rem] tracking-wider uppercase text-text-muted border border-bg-tertiary px-2 py-1">
+                  {t}
+                </span>
+              ))}
+            </div>
+
+            <div class="flex items-center gap-4">
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="group/link inline-flex items-center gap-1 font-mono text-xs tracking-wider text-text-secondary hover:text-accent-warm transition-colors"
+                >
+                  GitHub
+                  <svg class="h-3 w-3 transition-transform group-hover/link:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M17 7H7M17 7v10" />
+                  </svg>
+                </a>
+              )}
+              {project.demo && (
+                <a
+                  href={project.demo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="group/link inline-flex items-center gap-1 font-mono text-xs tracking-wider text-text-secondary hover:text-accent-warm transition-colors"
+                >
+                  Live Demo
+                  <svg class="h-3 w-3 transition-transform group-hover/link:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17L17 7M17 7H7M17 7v10" />
+                  </svg>
+                </a>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </ScrollReveal>
+</section>
