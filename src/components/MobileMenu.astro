@@ -1,0 +1,27 @@
+---
+export interface Props {
+  isOpen: boolean;
+}
+
+const { isOpen } = Astro.props;
+const navLinks = [
+  { href: '#about', label: 'About' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#contact', label: 'Contact' },
+];
+---
+
+<div id="mobile-menu" class={`fixed inset-0 z-40 bg-bg-primary/95 backdrop-blur-sm transition-opacity duration-300 ${isOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}>
+  <nav class="flex h-full flex-col items-center justify-center gap-8">
+    {navLinks.map((link) => (
+      <a
+        href={link.href}
+        class="font-display text-3xl font-bold text-text-primary hover:text-accent-warm transition-colors"
+        onclick="document.getElementById('mobile-menu').classList.add('opacity-0', 'pointer-events-none'); document.getElementById('mobile-menu').classList.remove('opacity-100', 'pointer-events-auto');"
+      >
+        {link.label}
+      </a>
+    ))}
+  </nav>
+</div>
