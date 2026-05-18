@@ -1,4 +1,6 @@
 ---
+import ScrollReveal from './ScrollReveal.astro';
+
 interface SkillCategory {
   name: string;
   skills: string[];
@@ -25,29 +27,31 @@ const categories: SkillCategory[] = [
 ---
 
 <section id="skills" class="px-6 py-24 lg:px-8 lg:py-32">
-  <div class="mx-auto max-w-[1280px]">
-    <p class="mb-4 font-mono text-xs tracking-[0.2em] uppercase text-text-muted">Skills</p>
+  <ScrollReveal>
+    <div class="mx-auto max-w-[1280px]">
+      <p class="mb-4 font-mono text-xs tracking-[0.2em] uppercase text-text-muted">Skills</p>
 
-    <h2 class="mb-12 font-display text-3xl font-bold leading-tight tracking-tight text-text-primary lg:text-4xl">
-      Technologies & Tools
-    </h2>
+      <h2 class="mb-12 font-display text-3xl font-bold leading-tight tracking-tight text-text-primary lg:text-4xl">
+        Technologies & Tools
+      </h2>
 
-    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-      {categories.map((category) => (
-        <div>
-          <p class="mb-4 font-mono text-xs tracking-widest uppercase text-text-muted">
-            {category.name}
-          </p>
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        {categories.map((category) => (
+          <div>
+            <p class="mb-4 font-mono text-xs tracking-widest uppercase text-text-muted">
+              {category.name}
+            </p>
 
-          <ul class="space-y-2">
-            {category.skills.map((skill) => (
-              <li class="font-mono text-sm text-text-secondary">
-                {skill}
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+            <ul class="space-y-2">
+              {category.skills.map((skill) => (
+                <li class="font-mono text-sm text-text-secondary">
+                  {skill}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
     </div>
-  </div>
+  </ScrollReveal>
 </section>
