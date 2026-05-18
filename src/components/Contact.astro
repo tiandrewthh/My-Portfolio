@@ -5,43 +5,235 @@ import ScrollReveal from './ScrollReveal.astro';
 <section id="contact" class="px-6 py-24 lg:px-8 lg:py-32">
   <ScrollReveal>
     <div class="mx-auto max-w-[1280px]">
-      <p class="mb-4 font-mono text-xs tracking-[0.2em] uppercase text-text-muted">Contact</p>
+      <div class="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_480px] lg:gap-12">
+        <!-- Left: text and links — original structure preserved -->
+        <div>
+          <p class="mb-4 font-mono text-xs tracking-[0.2em] uppercase text-text-muted">Contact</p>
 
-      <h2 class="mb-6 font-display text-3xl font-bold leading-tight tracking-tight text-text-primary lg:text-4xl">
-        Let's Connect
-      </h2>
+          <h2 class="mb-6 font-display text-3xl font-bold leading-tight tracking-tight text-text-primary lg:text-4xl">
+            Let's Connect
+          </h2>
 
-      <p class="mb-10 max-w-[600px] text-base leading-relaxed text-text-secondary">
-        Open to collaborations, research opportunities, and interesting projects. Whether you want to discuss AI, music, tech, or just say hello — I'd love to hear from you.
-      </p>
+          <p class="mb-10 max-w-[600px] text-base leading-relaxed text-text-secondary">
+            Open to collaborations, research opportunities, and interesting projects. Whether you want to discuss AI, music, tech, or just say hello — I'd love to hear from you.
+          </p>
 
-      <div class="flex flex-wrap items-center gap-6">
-        <a
-          href="https://github.com/tiandrewthh"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="group inline-flex items-center gap-2 font-mono text-sm tracking-wider text-text-secondary hover:text-accent-warm transition-colors"
-        >
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-          </svg>
-          github.com/tiandrewthh
-          <svg class="h-3 w-3 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M7 17L17 7M17 7H7M17 7v10" />
-          </svg>
-        </a>
+          <div class="flex flex-wrap items-center gap-6">
+            <a
+              href="https://github.com/tiandrewthh"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group inline-flex items-center gap-2 font-mono text-sm tracking-wider text-text-secondary hover:text-accent-warm transition-colors"
+            >
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+              </svg>
+              github.com/tiandrewthh
+              <svg class="h-3 w-3 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </a>
 
-        <a
-          href="mailto:tiandrewthh@gmail.com"
-          class="group inline-flex items-center gap-2 font-mono text-sm tracking-wider text-text-secondary hover:text-accent-warm transition-colors"
-        >
-          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="4" width="20" height="16" rx="2"/>
-            <path d="M22 7l-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/>
-          </svg>
-          tiandrewthh@gmail.com
-        </a>
-      </div>
-    </div>
+            <a
+              href="mailto:tiandrewthh@gmail.com"
+              class="group inline-flex items-center gap-2 font-mono text-sm tracking-wider text-text-secondary hover:text-accent-warm transition-colors"
+            >
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="M22 7l-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/>
+              </svg>
+              tiandrewthh@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: gallery image + hermes-style grain canvas -->
+        <div class="gallery-relative relative flex items-center justify-center lg:justify-end">
+          <img
+            src="/contact.webp"
+            alt="Let's Connect"
+            class="gallery-img relative z-0 h-auto max-h-[480px] w-full rounded-2xl object-cover"
+          />
+           <canvas
+             class="gallery-canvas absolute inset-0 z-10 h-full w-full mix-blend-mode-overlay opacity-15 pointer-events-none transition-opacity duration-300"
+             aria-hidden="true"
+           ></canvas>
+           <!-- Terminal overlay inspired by hermes-agent demo -->
+           <div class="terminal-overlay absolute bottom-4 left-4 z-20 max-w-[80%] rounded-lg border-4 border-double border-current/20 bg-black/80 p-3 opacity-0 transition-opacity duration-300 pointer-events-none">
+             <div class="terminal-header mb-2 flex items-center gap-1.5 border-b border-current/10 pb-2">
+               <span class="bg-current size-2 rounded-full opacity-80"></span>
+               <span class="bg-current size-2 rounded-full opacity-60"></span>
+               <span class="bg-current size-2 rounded-full opacity-40"></span>
+               <span class="ml-2 font-mono text-[0.625rem] tracking-widest uppercase opacity-50">Contact</span>
+             </div>
+             <div class="terminal-content whitespace-pre-wrap font-mono text-[0.75rem] leading-[1.7] text-current">
+               <span id="typed-text"></span><span class="blink">█</span>
+             </div>
+           </div>
+        </div>
+      </div> <!-- /grid -->
+    </div> <!-- /mx-auto max-w -->
   </ScrollReveal>
 </section>
+
+<style is:global>
+  /* Grid-layer both image and canvas so canvas pixels stay 1:1 with the img */
+  .gallery-relative { display: grid; }
+  .gallery-img,
+  .gallery-canvas   { grid-area: 1 / 1; }
+
+  /* Gallery image is not interactive — drop cursor to match */
+  .gallery-img {
+    cursor: default;
+    -webkit-user-drag: none;
+    user-select: none;
+  }
+
+  /* Hover animation (must use !important to beat the global prefers-reduced-motion rule) */
+  .gallery-img {
+    transition: transform 0.5s ease-out !important;
+    transition-duration: 0.5s !important;
+    transition-property: transform !important;
+  }
+  .gallery-relative:has(.gallery-img:hover) .gallery-img {
+    transform: scale(1.04);
+  }
+   .gallery-relative:has(.gallery-img:hover) .gallery-canvas {
+     opacity: 0.25;
+   }
+    .gallery-relative:has(.gallery-img:hover) .terminal-overlay {
+      opacity: 1;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .blink {
+      animation: blink 1s step-end infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    .blink {
+      animation: blink 1s step-end infinite;
+    }
+</style>
+
+<script>
+   (() => {
+     const root = document.querySelector('.gallery-relative');
+     if (!root) return;
+     const canvas = root.querySelector('.gallery-canvas');
+     const img = root.querySelector('.gallery-img');
+     if (!canvas || !img) return;
+     const c = canvas as HTMLCanvasElement;
+     
+     /* ---- sizing -------------------------------------------------- */
+     const sync = () => {
+       const dpr = Math.min(window.devicePixelRatio || 1, 2);
+       c.width = img.clientWidth * dpr;
+       c.height = img.clientHeight * dpr;
+       c.style.width = img.clientWidth + 'px';
+       c.style.height = img.clientHeight + 'px';
+     };
+     sync();
+     window.addEventListener('resize', sync);
+     
+     /* ---- hermes-agent grain -------------------------------------- */
+     const ctx = c.getContext('2d', { willReadFrequently: true })!;
+     
+     const fract = (x: number) => x - Math.floor(x);
+     const hash = (p: number) => {
+       const x = p * 0.1031;
+       const y = x * 0.1031;
+       return fract((x + y) * (y + 33.33)) * 0.43 + 0.57;
+     };
+     
+     const uSize = devicePixelRatio || 1;
+     const THRESH = 0.89;
+     const baseA = Math.round(255 * 0.4);
+     
+     const draw = () => {
+       if (c.width <= 0 || c.height <= 0) return;
+       const w_ = c.width;
+       const h_ = c.height;
+       const id = ctx.createImageData(w_, h_);
+       const d = id.data;
+       
+       for (let y = 0; y < h_; y += uSize) {
+         for (let x = 0; x < w_; x += uSize) {
+           const fx = Math.floor(x / uSize) / w_ + 0.1301;
+           const fy = Math.floor(y / uSize) / h_ + 0.2317;
+           const n = hash(fx) * hash(fy);
+           if (n <= THRESH) continue;
+           
+           for (let dy = 0; dy < uSize && y + dy < h_; dy++) {
+             for (let xx = 0; xx < uSize && x + xx < w_; xx++) {
+               const i = ((y + dy) * w_ + (x + xx)) * 4;
+               d[i] = Math.min(255, Math.floor(hash(n) * baseA));
+               d[i + 1] = Math.min(255, Math.floor(hash(n + 0.07) * baseA));
+               d[i + 2] = Math.min(255, Math.floor(hash(n + 0.03) * baseA));
+               d[i + 3] = Math.round(n * 255);
+             }
+           }
+         }
+       }
+       ctx.putImageData(id, 0, 0);
+     };
+     
+     /* ----- hover interaction ----- */
+     root.addEventListener('mouseenter', () => {
+       draw();
+       canvas.style.opacity = '1';
+     });
+     root.addEventListener('mouseleave', () => {
+       canvas.style.opacity = '0';
+     });
+     
+     /* ----- lifecycle ------------------------------------------------ */
+      new ResizeObserver(() => { sync(); }).observe(img);
+
+      /* ----- terminal typing ----- */
+      const terminalOverlay = root.querySelector('.terminal-overlay');
+      const typedTextSpan = root.querySelector('#typed-text');
+      if (terminalOverlay && typedTextSpan) {
+        let typed = false;
+        let intervalId;
+        const lines = [
+          '$ contact --email',
+          'tiandrewthh@gmail.com',
+          '$ contact --github',
+          'github.com/tiandrewthh'
+        ];
+        const text = lines.join('\n');
+        let charIndex = 0;
+
+        const type = () => {
+          if (charIndex < text.length) {
+            typedTextSpan.textContent += text.charAt(charIndex);
+            charIndex++;
+          } else {
+            clearInterval(intervalId);
+          }
+        };
+
+        root.addEventListener('mouseenter', () => {
+          if (typed) return;
+          typed = true;
+          typedTextSpan.textContent = '';
+          charIndex = 0;
+          intervalId = window.setInterval(type, 50);
+        });
+
+        root.addEventListener('mouseleave', () => {
+          clearInterval(intervalId);
+          typed = false;
+          typedTextSpan.textContent = '';
+        });
+      }
+
+    })();
+</script>

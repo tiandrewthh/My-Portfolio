@@ -35,4 +35,12 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+  /* Allow hover animations on contact gallery image */
+  .gallery-img,
+  .gallery-img * {
+    transition-duration: inherit !important;
+  }
+  .gallery-img:hover {
+    transition-duration: 0.5s !important;
+  }
 }
